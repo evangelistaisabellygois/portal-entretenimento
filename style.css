@@ -1,0 +1,49 @@
+body {
+    background-color: #faf8f8;
+}
+
+h1 {
+    text-align: center;
+}
+
+.secao {
+    background-color: rgb(121, 55, 55);
+}
+
+
+#filmes {
+    border-top: 15px solid rgb(243, 215, 215);
+}
+
+#musica {
+    border-top: 15px solid rgb(243, 215, 215);
+}
+
+#jogos {
+    border-top: 15px solid rgb(243, 215, 215);
+}
+
+
+.container {
+    display: flex;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 20px;
+}
+
+.secao {
+    width: 45%;
+}
+
+.secao {
+    border-radius: 10px;
+}
+
+img {
+    width: 60%;
+    border-radius: 10px;
+}
